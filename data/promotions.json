@@ -1,0 +1,32 @@
+[
+  {
+    "id": "morning-pair",
+    "title": "Ранкова пара",
+    "summary": "Кава й випічка разом — особливо смачно до 11:00.",
+    "image": "https://images.unsplash.com/photo-1792974553111-12b70f5c89d9?auto=format&fit=crop&w=1200&q=85",
+    "link": "menu.html",
+    "startDate": "",
+    "endDate": "",
+    "published": true
+  },
+  {
+    "id": "seasonal-taste",
+    "title": "Смак сезону",
+    "summary": "Спробуй новий напій, поки він у меню.",
+    "image": "https://images.unsplash.com/photo-1683771419613-0a608d8f5cf6?auto=format&fit=crop&w=1200&q=85",
+    "link": "menu.html",
+    "startDate": "",
+    "endDate": "",
+    "published": true
+  },
+  {
+    "id": "coffee-together",
+    "title": "Кава для своїх",
+    "summary": "Завітай із другом на улюблену класику.",
+    "image": "https://images.unsplash.com/photo-1752757257738-9a4f136b3f87?auto=format&fit=crop&w=1200&q=85",
+    "link": "cafes.html",
+    "startDate": "",
+    "endDate": "",
+    "published": true
+  }
+]

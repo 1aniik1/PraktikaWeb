@@ -1,0 +1,56 @@
+[
+  {
+    "id": "espresso",
+    "name": "Еспресо",
+    "category": "Кава",
+    "description": "Насичений смак із добірних зерен.",
+    "price": 65,
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  },
+  {
+    "id": "flat-white",
+    "name": "Флет-вайт",
+    "category": "Кава",
+    "description": "Подвійне еспресо з ніжним молоком.",
+    "price": 95,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  },
+  {
+    "id": "seasonal-latte",
+    "name": "Сезонне лате",
+    "category": "Сезонні напої",
+    "description": "Лате з авторським сиропом і теплими спеціями.",
+    "price": 125,
+    "image": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  },
+  {
+    "id": "matcha",
+    "name": "Матча-лате",
+    "category": "Сезонні напої",
+    "description": "Японська матча на молоці або рослинній основі.",
+    "price": 135,
+    "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  },
+  {
+    "id": "croissant",
+    "name": "Мигдалевий круасан",
+    "category": "Випічка й десерти",
+    "description": "Хрустка випічка з мигдалевим кремом.",
+    "price": 85,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  },
+  {
+    "id": "cheesecake",
+    "name": "Чізкейк",
+    "category": "Випічка й десерти",
+    "description": "Ніжний вершковий десерт до улюбленої кави.",
+    "price": 145,
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85",
+    "available": true
+  }
+]
